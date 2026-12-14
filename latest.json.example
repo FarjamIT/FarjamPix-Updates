@@ -1,0 +1,8 @@
+{
+  "version": "13.48.0",
+  "minimumSupportedVersion": "13.0.0",
+  "packageUrl": "https://github.com/FarjamIT/FarjamPix-Updates/releases/download/v13.48.0/FarjamPix-win-x86-v13.48.0.zip",
+  "sha256": "REPLACE_WITH_64_CHARACTER_SHA256",
+  "releaseNotes": "REPLACE_WITH_RELEASE_NOTES",
+  "publishedAtUtc": "2026-12-14T00:00:00Z"
+}
