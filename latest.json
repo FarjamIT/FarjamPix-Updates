@@ -1,8 +1,8 @@
 {
-  "Version": "13.48.1",
+  "PackageUrl": "https://github.com/FarjamIT/FarjamPix-Updates/releases/download/v13.48.2/FarjamPix-win-x86-v13.48.2.zip",
+  "PublishedAtUtc": "2026-12-15T10:29:07Z",
   "MinimumSupportedVersion": "",
-  "PackageUrl": "https://github.com/FarjamIT/FarjamPix-Updates/releases/download/v13.48.1/FarjamPix-win-x86-v13.48.1.zip",
-  "Sha256": "0e9b038578f6b3ceae0a95ab4425d563448caa55e504035141f6ee3d36b53745",
-  "ReleaseNotes": "نسخه رسمی 13.48.1: بهبود فرایند به‌روزرسانی خودکار و رفع اشکالات.",
-  "PublishedAtUtc": "2026-12-14T22:07:19Z"
+  "ReleaseNotes": "نسخه  اصلاحات اسکن، تغییر نام صفحات اسکن‌شده و حفظ پیش‌نمایش با دابل‌کلیک.",
+  "Version": "13.48.2",
+  "Sha256": "e3750fbe7d9d3848263748faea8c1e9d986f1d15e32c8a2a963be675ecb77b82"
 }
