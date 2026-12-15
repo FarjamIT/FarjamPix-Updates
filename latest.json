@@ -1,8 +1,8 @@
 {
-  "Sha256": "1888a80d8daef3e21481f5ede9496b4a1bf17916a583df4b4f5ee80a5f1da99d",
-  "Version": "13.48.4",
-  "MinimumSupportedVersion": "",
   "PackageUrl": "https://github.com/FarjamIT/FarjamPix-Updates/releases/download/v13.48.4/FarjamPix-win-x86-v13.48.4.zip",
-  "PublishedAtUtc": "2026-12-15T13:43:03Z",
-  "ReleaseNotes": "نسخه  نمایش درصد و سرعت دانلود به‌روزرسانی، حجم دریافت و زمان باقی‌مانده؛ حذف شماره نسخه از صفحه اصلی."
+  "MinimumSupportedVersion": "",
+  "ReleaseNotes": "نسخه  نمایش درصد و سرعت دانلود به‌روزرسانی، حجم دریافت و زمان باقی‌مانده؛ حذف شماره نسخه از صفحه اصلی.",
+  "Version": "13.48.4",
+  "Sha256": "5d5d21411cdd6b4cc18bcb63799415700a80b8d27bcedf864556c29555a35e1f",
+  "PublishedAtUtc": "2026-12-15T16:39:40Z"
 }
