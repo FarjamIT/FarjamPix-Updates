@@ -1,8 +1,8 @@
 {
-  "Sha256": "09cdcde7a0de6243d3a1752d6ecbf1c074eac47e0d426f5cc93c8626823a498c",
-  "Version": "13.48.5",
-  "PackageUrl": "https://github.com/FarjamIT/FarjamPix-Updates/releases/download/v13.48.5/FarjamPix-win-x86-v13.48.5.zip",
-  "PublishedAtUtc": "2026-12-15T17:39:32Z",
+  "Version": "13.49.0",
   "MinimumSupportedVersion": "",
-  "ReleaseNotes": "آزمایش به‌روزرسانی FarjamPix از نسخه 13.48.4 به 13.48.5 و بررسی عملکرد دریافت و نصب خودکار."
+  "PackageUrl": "https://github.com/FarjamIT/FarjamPix-Updates/releases/download/v13.49.0/FarjamPix-win-x86-v13.49.0.zip",
+  "Sha256": "d8567991ef8184893e82e854a6d42512737cc0bc1738bc4e135456aeb4785b08",
+  "ReleaseNotes": "انتشار رسمی نسخه 13.49.0 برنامه FarjamPix\nاین نسخه شامل بهبودهای برنامه و اصلاحات پایداری است.\nبرای دریافت به‌روزرسانی، از قابلیت «بررسی به‌روزرسانی» داخل برنامه استفاده کنید.",
+  "PublishedAtUtc": "2026-12-17T15:02:47Z"
 }
